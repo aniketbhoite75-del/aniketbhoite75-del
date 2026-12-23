@@ -25,7 +25,6 @@ I'm an aspiring data professional interested in using data analytics, machine le
 
 ### 🚀 Featured Projects
 
-- **Retail Churn Segmentation** – Customer analysis and churn-related insights.
 - **Cricket Match and Player Performance Forecasting** – Hybrid deep learning approach for cricket forecasting.
 - **CivicPulse AI** – AI-based project focused on civic-related problem solving.
 
