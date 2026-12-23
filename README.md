@@ -1,6 +1,6 @@
 # Hi, I'm Aniket Bhoite 👋
 
-### Aspiring Data Analyst | Data Science | AI/ML
+### Data Analyst | Data Science | AI/ML
 
 I'm an aspiring data professional interested in using data analytics, machine learning, and visualization to solve real-world problems.
 
